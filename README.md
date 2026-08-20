@@ -1,6 +1,6 @@
 # About me
 
-Computer Science student based in Osijek (Croatia), focused on
+Hi I'm Lovro, a Computer Science student based in Osijek (Croatia), focused on
 backend and software engineering with interest in automatization and AgriTech.
 
 ### Currently working with
