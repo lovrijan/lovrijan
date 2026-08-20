@@ -1,4 +1,4 @@
-# Hi, I'm Lovro 👋
+# Hi, I'm Lovro
 
 Computer Science student based in Osijek (Croatia), focused on
 backend and software engineering with interest in automatization and AgriTech.
